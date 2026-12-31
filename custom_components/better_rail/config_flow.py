@@ -43,6 +43,7 @@ class BetterRailConfigFlow(ConfigFlow, domain=DOMAIN):
         self, user_input: dict[str, Any] | None = None
     ) -> ConfigFlowResult:
         """Ask for the start and end stations."""
+        await self.hass.async_add_executor_job(get_stations)
         errors: dict[str, str] = {}
         if user_input:
             start, destination = user_input[CONF_START], user_input[CONF_DESTINATION]
