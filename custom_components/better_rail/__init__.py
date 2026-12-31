@@ -14,6 +14,7 @@ from .coordinator import (
     BetterRailCoordinator,
     BetterRailServiceStatusCoordinator,
 )
+from .stations import get_stations
 
 PLATFORMS: list[Platform] = [Platform.BINARY_SENSOR, Platform.SENSOR]
 
@@ -63,6 +64,7 @@ async def _async_release_status_coordinator(
 
 async def async_setup_entry(hass: HomeAssistant, entry: BetterRailConfigEntry) -> bool:
     """Set up Better Rail from a config entry."""
+    await hass.async_add_executor_job(get_stations)
     status_coordinator = await _async_acquire_status_coordinator(hass, entry.entry_id)
     coordinator = BetterRailCoordinator(
         hass,
