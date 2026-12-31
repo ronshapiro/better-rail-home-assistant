@@ -7,10 +7,12 @@
       "departure_delay": {"default": "mdi:timeline-clock"},
       "platform": {"default": "mdi:bus-stop-uncovered"},
       "train_number": {"default": "mdi:numeric"},
-      "trains": {"default": "mdi:train"}
+      "trains": {"default": "mdi:train"},
+      "service_status": {"default": "mdi:railroad-light"}
     },
     "binary_sensor": {
-      "cancelled": {"default": "mdi:train-car-off"}
+      "cancelled": {"default": "mdi:train-car-off"},
+      "stopped_early": {"default": "mdi:alert-octagon-outline"}
     }
   }
 }

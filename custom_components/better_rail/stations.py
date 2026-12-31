@@ -22,6 +22,12 @@ def get_stations() -> dict[str, Station]:
 
 
 def station_name(station_id: str) -> str:
-    """Return a display name for a station ID."""
+    """Return an English display name for a station ID."""
     station = get_stations().get(station_id)
     return station["en"] if station else station_id
+
+
+def station_name_he(station_id: str) -> str:
+    """Return a Hebrew display name for a station ID."""
+    station = get_stations().get(station_id)
+    return station["he"] if station else station_id

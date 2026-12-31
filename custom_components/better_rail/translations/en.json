@@ -40,11 +40,26 @@
       },
       "trains": {
         "name": "Trains{suffix}"
+      },
+      "service_status": {
+        "name": "Service status",
+        "state": {
+          "good_service": "Good service",
+          "minor_delays": "Minor delays",
+          "severe_delays": "Severe delays",
+          "part_suspended": "Part suspended",
+          "suspended": "Suspended",
+          "no_service": "No service",
+          "unknown": "Unknown"
+        }
       }
     },
     "binary_sensor": {
       "cancelled": {
         "name": "Cancelled{suffix}"
+      },
+      "stopped_early": {
+        "name": "Stopped early"
       }
     }
   }
